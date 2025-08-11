@@ -1,0 +1,33 @@
+@font-face {
+    font-family: Basis Grotesque Pro;
+    font-style: normal;
+    font-weight: 400;
+    src: url(BasisGrotesquePro-Regular.static.woff2) format("woff2");
+    font-display: swap
+}
+
+@font-face {
+    font-family: Basis Grotesque Pro;
+    font-style: normal;
+    font-weight: 500;
+    src: url(BasisGrotesquePro-Medium.static.woff2) format("woff2");
+    font-display: swap
+}
+
+@font-face {
+    font-family: Basis Grotesque Pro;
+    font-style: normal;
+    font-weight: 700;
+    src: url(BasisGrotesquePro-Bold.static.woff2) format("woff2");
+    font-display: swap
+}
+
+@font-face {
+    font-family: Nib Pro;
+    font-style: normal;
+    font-weight: 400;
+    src: url(nib-regular-pro.static.woff2) format("woff2");
+    font-display: swap
+}
+
+/*# sourceMappingURL=/cdn/shop/t/58/assets/fonts.static.css.map?v=135978770522522238511752087113 */
